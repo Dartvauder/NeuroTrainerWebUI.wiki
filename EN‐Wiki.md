@@ -1,6 +1,6 @@
 ## How to use:
 
-#### Interface has six tabs: LLM, StableDiffusion, Gallery, ModelDownloader, Settings and System. Select the one you need and follow the instructions below 
+#### Interface has six tabs: LLM, StableDiffusion, Wiki, ModelDownloader, Settings and System. Select the one you need and follow the instructions below 
 
 ### LLM - has five sub-tabs:
 
@@ -83,9 +83,9 @@
 6) Set up the models parameters to generate
 7) Click the `Submit` button to receive the generated image
 
-### Gallery:
+### Wiki:
 
-* Here you can view files from the outputs directory
+* Here you can view online or offline wiki of project
 
 ### ModelDownloader:
 
@@ -95,7 +95,7 @@
 
 ### Settings: 
 
-* Here you can change the application settings. For now you can only change `Share` mode to `True` or `False`
+* Here you can change the application settings
 
 ### System: 
 
@@ -107,6 +107,7 @@
 2) You can press the `Clear` button to reset your selection
 3) You can turn off the application using the `Close terminal` button
 4) You can open the *finetuned-models*, *datasets*, and *outputs* folders by clicking on the folder name button
+5) You can reload interface dropdown lists by clicking on the `Reload interface`
 
 ## Where can i get models and datasets?
 
