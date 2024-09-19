@@ -1,3 +1,1 @@
-![image](https://github.com/Dartvauder/NeuroSandboxWebUI/assets/140557322/d97ed340-3494-4786-99c0-748a9b1779e5)
-
-### EN: Welcome to the NeuroSandboxWebUI wiki! Here you can see the [roadmap](https://github.com/Dartvauder/NeuroTrainerWebUI/wiki/RoadmapEN), [bug tracker](https://github.com/Dartvauder/NeuroTrainerWebUI/wiki/BugTrackerEN) and [tutorial](https://github.com/Dartvauder/NeuroTrainerWebUI/wiki/TutorialEN) of the project
+q
